@@ -17,10 +17,10 @@
 </div>
 
 <p align="center">
-  <a href="https://www.modelscope.cn/datasets/GelerCAT/PhysicalWorld">
+  <a href="#dataset">
     <picture>
-      <source media="(max-width: 720px)" srcset="assets/dataset-mobile.svg">
-      <img src="assets/dataset.svg" width="100%" alt="1.7M+ dataset downloads on ModelScope · 60M+ rendered frames · 100+ hours of gameplay · 12 UE5 scenes">
+      <source media="(max-width: 720px)" srcset="assets/project-stats-mobile.svg">
+      <img src="assets/project-stats.svg" width="100%" alt="60M+ rendered frames · 100+ hours of gameplay · 12 UE5 scenes · 10 gravity settings">
     </picture>
   </a>
 </p>
@@ -69,9 +69,13 @@ The example writes trajectories and a JSON comparison. To test your own input, [
 
 ## Dataset
 
-PhysEditWorld contains over 60 million frames from 12 UE5 scenes and more than 100 hours of gameplay. Each sample pairs synchronized multi-view RGB, depth, normals and audio with actions, camera trajectories, engine states, semantic annotations and gravity labels.
+The [paper](https://arxiv.org/abs/2606.26694) describes the full 12-scene dataset, which pairs multi-view RGB, depth, normals and audio with actions, camera trajectories, engine states, semantic annotations and gravity labels.
 
-<a href="https://www.modelscope.cn/datasets/GelerCAT/PhysicalWorld"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodelscope.cn%2Fopenapi%2Fv1%2Fdatasets%2FGelerCAT%2FPhysicalWorld&amp;query=%24.data.downloads&amp;label=ModelScope+downloads&amp;style=for-the-badge&amp;color=0f766e&amp;labelColor=111e3a&amp;cacheSeconds=3600" width="300" alt="View dataset downloads on ModelScope"></a>
+The [public release on ModelScope](https://modelscope.cn/datasets/GelerCAT/PhysicalWorld/files?Revision=0917-camera-fix) covers 8 scenes and 10 gravity settings. It includes 6,560 rollouts, each with 8 synchronized RGB views and matching frame and event metadata.
+
+<a href="https://www.modelscope.cn/datasets/GelerCAT/PhysicalWorld"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodelscope.cn%2Fopenapi%2Fv1%2Fdatasets%2FGelerCAT%2FPhysicalWorld&amp;query=%24.data.downloads&amp;label=ModelScope+downloads&amp;style=for-the-badge&amp;color=0f766e&amp;labelColor=111e3a&amp;cacheSeconds=3600" width="230" alt="Downloads reported by ModelScope"></a>
+
+<sub>ModelScope’s <a href="https://github.com/modelscope/modelscope_hub/releases/tag/v0.7.2">download count</a> can include partial and repeated downloads. It does not measure unique users.</sub>
 
 [![PhysEditWorld scenes, matched replays, camera trajectories and synchronized modalities](assets/physeditworld-overview.webp)](https://yizhiqianbi.github.io/physeditworld/)
 

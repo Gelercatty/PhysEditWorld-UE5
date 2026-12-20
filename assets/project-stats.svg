@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 142" width="1200" height="142" role="img" aria-labelledby="title">
+  <title id="title">PhysEditWorld — 60M+ rendered frames · 100+ hours of gameplay · 12 UE5 scenes · 10 gravity settings</title>
+  <rect width="1200" height="142" rx="18" fill="#eff5fa"/>
+  <path d="M900 0H1182Q1200 0 1200 18V124Q1200 142 1182 142H900Z" fill="#d9f7f1"/>
+  <path d="M300 32V110M600 32V110" stroke="#c9d6e0" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="150" y="74" font-weight="bold" font-size="54" letter-spacing="-1.5" fill="#132842">60M+</text>
+    <text x="150" y="110" font-size="24" fill="#405870">Rendered frames</text>
+    <text x="450" y="74" font-weight="bold" font-size="54" letter-spacing="-1.5" fill="#132842">100+</text>
+    <text x="450" y="110" font-size="24" fill="#405870">Gameplay hours</text>
+    <text x="750" y="74" font-weight="bold" font-size="54" letter-spacing="-1.5" fill="#132842">12</text>
+    <text x="750" y="110" font-size="24" fill="#405870">UE5 scenes</text>
+    <text x="1050" y="74" font-weight="bold" font-size="54" letter-spacing="-1.5" fill="#075e56">10</text>
+    <text x="1050" y="110" font-size="24" fill="#165b58">Gravity settings</text>
+  </g>
+</svg>
