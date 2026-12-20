@@ -30,14 +30,20 @@ PhysEditWorld is a multimodal dataset for studying how game world models respond
 
 The dataset spans **12 UE5 scenes**, **100+ hours of gameplay**, and **60M+ rendered frames**. It includes synchronized multi-view RGB, depth, normals, and audio, along with action traces, camera trajectories, engine states, semantic annotations, and gravity labels. The paper reports improvements in gravity-sensitive motion generation and gravity understanding after training with PhysEditWorld. [Full abstract](https://arxiv.org/abs/2606.26694).
 
+## UE 5.7 Editor plugin · 0.1.0-rc.2
+
+[Build and install the plugin](Plugins/PhysEditWorld/README.md) in a clean Third Person project. Open **Window → PhysEditWorld**, click **Record**, move and jump, then press **T** and choose **Replay Latest**. No Blueprint changes are needed.
+
+For a fixed-step comparison, [replay a matched jump](Examples/ThirdPerson/README.md) at 0.5× and 1.0× gravity. The example captures input and character trajectories at 60 Hz. You can also [replay your own recording](Plugins/PhysEditWorld/README.md#replay-a-saved-take). Movie Render Graph output and the Linux batch tools are still in preparation.
+
 ## Open-source checklist
 
 - [x] Publish the **dataset** on ModelScope.
-- [ ] Release the **UE 5.7 Editor plugin** for scene preparation, action recording, and replay setup.
+- [x] Provide the **UE 5.7 Editor plugin** release candidate for scene preparation, action recording, and replay setup.
 - [ ] Release the **Linux batch tools** for plan validation, headless replay, rendering, and video encoding.
 - [ ] Release the **Third Person rollout demo** with the same movement and jump inputs replayed at **0.5× and 1.0× gravity**.
 
-The planned demo uses the standard UE 5.7 **Third Person** template with **Variant** set to **None**. [Epic’s template guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/third-person-template-in-unreal-engine?application_version=5.7)
+The trajectory example and planned rendering demo use the standard UE 5.7 **Third Person** template with **Variant** set to **None**. [Epic’s template guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/third-person-template-in-unreal-engine?application_version=5.7)
 
 ## Citation
 

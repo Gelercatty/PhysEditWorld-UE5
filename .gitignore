@@ -1,0 +1,11 @@
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+**/__pycache__/
+*.pyc
+.DS_Store
+.vs/
+*.sln
+*.pdb
+*.user
