@@ -16,6 +16,15 @@
 
 </div>
 
+<p align="center">
+  <a href="https://www.modelscope.cn/datasets/GelerCAT/PhysicalWorld">
+    <picture>
+      <source media="(max-width: 720px)" srcset="assets/dataset-mobile.svg">
+      <img src="assets/dataset.svg" width="100%" alt="1.7M+ dataset downloads on ModelScope · 60M+ rendered frames · 100+ hours of gameplay · 12 UE5 scenes">
+    </picture>
+  </a>
+</p>
+
 Record a player’s actions once and replay them under different gravity settings. PhysEditWorld keeps the scene, starting pose, controller and camera policy fixed so you can measure how the motion changes.
 
 ## News
@@ -60,11 +69,9 @@ The example writes trajectories and a JSON comparison. To test your own input, [
 
 ## Dataset
 
-**12 UE5 scenes** &nbsp;·&nbsp; **100+ hours of gameplay** &nbsp;·&nbsp; **60M+ rendered frames**
+PhysEditWorld contains over 60 million frames from 12 UE5 scenes and more than 100 hours of gameplay. Each sample pairs synchronized multi-view RGB, depth, normals and audio with actions, camera trajectories, engine states, semantic annotations and gravity labels.
 
-Each sample pairs synchronized multi-view RGB, depth, normals and audio with actions, camera trajectories, engine states, semantic annotations and gravity labels.
-
-[Browse the dataset on ModelScope](https://www.modelscope.cn/datasets/GelerCAT/PhysicalWorld) &nbsp; <a href="https://www.modelscope.cn/datasets/GelerCAT/PhysicalWorld"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodelscope.cn%2Fopenapi%2Fv1%2Fdatasets%2FGelerCAT%2FPhysicalWorld&amp;query=%24.data.downloads&amp;label=ModelScope+downloads&amp;color=1677ff&amp;cacheSeconds=3600" alt="ModelScope dataset downloads"></a>
+<a href="https://www.modelscope.cn/datasets/GelerCAT/PhysicalWorld"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodelscope.cn%2Fopenapi%2Fv1%2Fdatasets%2FGelerCAT%2FPhysicalWorld&amp;query=%24.data.downloads&amp;label=ModelScope+downloads&amp;style=for-the-badge&amp;color=0f766e&amp;labelColor=111e3a&amp;cacheSeconds=3600" width="300" alt="View dataset downloads on ModelScope"></a>
 
 [![PhysEditWorld scenes, matched replays, camera trajectories and synchronized modalities](assets/physeditworld-overview.webp)](https://yizhiqianbi.github.io/physeditworld/)
 

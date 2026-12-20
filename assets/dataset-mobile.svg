@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 232" width="680" height="232" role="img" aria-labelledby="title">
+  <title id="title">PhysEditWorld dataset on ModelScope — over 1.7 million downloads</title>
+  <rect width="680" height="232" rx="18" fill="#eff5fa"/>
+  <rect width="680" height="116" rx="18" fill="#d9f7f1"/>
+  <path d="M0 94H680V116H0Z" fill="#d9f7f1"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(38 58)" fill="none" stroke="#086e65" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 -21V8M8 -4L20 8L32 -4M0 9V19H40V9"/>
+    </g>
+    <text x="106" y="83" font-weight="bold" font-size="72" letter-spacing="-3" fill="#075e56">1.7M+</text>
+    <text x="322" y="50" font-size="29" font-weight="bold" fill="#142d43">Dataset downloads</text>
+    <text x="322" y="84" font-size="25" fill="#226460">on ModelScope</text>
+    <path d="M231 140V208M469 140V208" stroke="#c9d6e0" stroke-width="2"/>
+    <text x="116" y="169" text-anchor="middle" font-weight="bold" font-size="47" letter-spacing="-1.5" fill="#132842">60M+</text>
+    <text x="116" y="205" text-anchor="middle" font-size="23" fill="#405870">Rendered frames</text>
+    <text x="350" y="169" text-anchor="middle" font-weight="bold" font-size="47" letter-spacing="-1.5" fill="#132842">100+</text>
+    <text x="350" y="205" text-anchor="middle" font-size="23" fill="#405870">Gameplay hours</text>
+    <text x="575" y="169" text-anchor="middle" font-weight="bold" font-size="47" letter-spacing="-1.5" fill="#132842">12</text>
+    <text x="575" y="205" text-anchor="middle" font-size="23" fill="#405870">UE5 scenes</text>
+  </g>
+</svg>
