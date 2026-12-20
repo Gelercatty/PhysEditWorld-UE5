@@ -1,49 +1,89 @@
-<div align="center">
-
-<p>
-  <a href="assets/physeditworld-overview.webp">
-    <img src="assets/physeditworld-overview.webp" width="680" alt="Figure 1 from the PhysEditWorld paper showing matched replay and synchronized outputs">
-  </a>
+<p align="center">
+  <a href="https://yizhiqianbi.github.io/physeditworld/"><img src="assets/physeditworld.svg" width="100%" alt="PhysEditWorld — the same jump at normal and half gravity in Unreal Engine 5"></a>
 </p>
 
-<h1>PhysEditWorld</h1>
+<div align="center">
 
-<p><strong>A Large-Scale Dataset Toward Physics-Editable World Models</strong></p>
+**A Large-Scale Dataset Toward Physics-Editable World Models**
+
+<p>
+  <a href="https://yizhiqianbi.github.io/physeditworld/"><strong>Project&nbsp;Page</strong></a> &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2606.26694"><strong>Paper</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.modelscope.cn/datasets/GelerCAT/PhysicalWorld"><strong>Dataset</strong></a> &nbsp; &nbsp;
+  <a href="#quick-start"><strong>Quick&nbsp;Start</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Gelercatty/PhysEditWorld-UE5/releases/tag/v0.1.0"><strong>Release&nbsp;v0.1.0</strong></a>
+</p>
+
+</div>
+
+Record a player’s actions once and replay them under different gravity settings. PhysEditWorld keeps the scene, starting pose, controller and camera policy fixed so you can measure how the motion changes.
+
+## News
+
+- **Dec 20, 2026** · [**UE 5.7 Editor plugin v0.1.0**](https://github.com/Gelercatty/PhysEditWorld-UE5/releases/tag/v0.1.0) is out with recording, replay and a [60 Hz example](Examples/ThirdPerson/README.md).
+- **Jun 25, 2026** · We posted the [PhysEditWorld paper](https://arxiv.org/abs/2606.26694) on arXiv.
+
+## Quick Start
+
+**[Source ZIP](https://github.com/Gelercatty/PhysEditWorld-UE5/releases/download/v0.1.0/PhysEditWorld-UE5-0.1.0-source.zip)** &nbsp;·&nbsp; [Install](Plugins/PhysEditWorld/README.md) &nbsp;·&nbsp; [Verify setup](Plugins/PhysEditWorld/README.md#verify-the-installation)
+
+### 1. Build on Windows
+
+Use **Unreal Engine 5.7** with the Windows C++ toolchain and SDK. Create a **Third Person** Blueprint project with **Variant** set to **None**, then close the editor. Extract the ZIP, open PowerShell in the folder containing `Tools`, and adjust both paths.
+
+```powershell
+$ue = 'C:\Program Files\Epic Games\UE_5.7'
+$project = 'C:\Projects\JumpTest\JumpTest.uproject'
+.\Tools\BuildPlugin.ps1 -Engine $ue -Project $project
+```
+
+### 2. Record and replay
+
+Open the project and choose **Window → PhysEditWorld**. If the entry is missing, enable the plugin under **Edit → Plugins** and restart.
+
+1. Click **Record**. Move with <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> and jump with <kbd>Space</kbd>.
+2. Press <kbd>T</kbd> to save or <kbd>Esc</kbd> to discard the take.
+3. Click **Replay Latest** to watch the recording or **Open Recordings** to find its CSV.
+
+Quick Start runs in a temporary play window. Your level and Blueprints stay unchanged.
+
+### 3. Compare gravity
+
+[Run the matched jump example](Examples/ThirdPerson/README.md) to reproduce the curves in the banner. The same movement and jump inputs produced these measurements in the UE 5.7.4 template.
+
+| Gravity | Jump height | Time airborne | Forward travel |
+| :-- | --: | --: | --: |
+| 1.0 g | 127.53 cm | 1.02 s | 317.38 cm |
+| 0.5 g | 255.10 cm | 2.03 s | 317.38 cm |
+
+The example writes trajectories and a JSON comparison. To test your own input, [replay a saved take](Plugins/PhysEditWorld/README.md#replay-a-saved-take).
+
+## Dataset
+
+**12 UE5 scenes** &nbsp;·&nbsp; **100+ hours of gameplay** &nbsp;·&nbsp; **60M+ rendered frames**
+
+Each sample pairs synchronized multi-view RGB, depth, normals and audio with actions, camera trajectories, engine states, semantic annotations and gravity labels.
+
+[Browse the dataset on ModelScope](https://www.modelscope.cn/datasets/GelerCAT/PhysicalWorld) &nbsp; <a href="https://www.modelscope.cn/datasets/GelerCAT/PhysicalWorld"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodelscope.cn%2Fopenapi%2Fv1%2Fdatasets%2FGelerCAT%2FPhysicalWorld&amp;query=%24.data.downloads&amp;label=ModelScope+downloads&amp;color=1677ff&amp;cacheSeconds=3600" alt="ModelScope dataset downloads"></a>
+
+[![PhysEditWorld scenes, matched replays, camera trajectories and synchronized modalities](assets/physeditworld-overview.webp)](https://yizhiqianbi.github.io/physeditworld/)
+
+## Release status
+
+- [x] [Dataset](https://www.modelscope.cn/datasets/GelerCAT/PhysicalWorld) and [paper](https://arxiv.org/abs/2606.26694)
+- [x] [Editor plugin source](Plugins/PhysEditWorld/README.md) and [trajectory example](Examples/ThirdPerson/README.md)
+- [ ] Linux batch tools for replay, rendering and encoding
+- [ ] Rendered Third Person rollouts at both gravity settings
+
+Tested on **UE 5.7.4 Win64 Editor**. The [multi-camera integration](Plugins/PhysEditWorld/README.md#movie-render-graph-integration) requires a project-specific graph and rig. Packaged games and Linux builds remain unverified.
+
+## Authors
 
 <p>
   Bin&nbsp;Hu<sup>*</sup>, Yanwen&nbsp;Ma<sup>*</sup>, Jiehui&nbsp;Huang, Ziliang&nbsp;Zhang, Haoning&nbsp;Wu, Ruicheng&nbsp;Zhang, Yaokun&nbsp;Li, Zijun&nbsp;Wang, Yuechen&nbsp;Zhang, Chun-Mei&nbsp;Tseng, Hanhui&nbsp;Li, Shengju&nbsp;Qian, Jun&nbsp;Zhou, Kaipeng&nbsp;Zhang, Xiaodan&nbsp;Liang, Jiaya&nbsp;Jia, Xiu&nbsp;Li
   <br>
   <sub>* Equal contribution</sub>
 </p>
-
-<p>
-  <a href="https://yizhiqianbi.github.io/physeditworld/"><img src="https://img.shields.io/badge/Project%20Page-374151" alt="PhysEditWorld project homepage"></a>
-  <a href="https://arxiv.org/abs/2606.26694"><img src="https://img.shields.io/badge/Paper-B31B1B" alt="Paper on arXiv"></a>
-  <a href="https://www.modelscope.cn/datasets/GelerCAT/PhysicalWorld"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodelscope.cn%2Fopenapi%2Fv1%2Fdatasets%2FGelerCAT%2FPhysicalWorld&amp;query=%24.data.downloads&amp;label=ModelScope+downloads&amp;color=1677ff&amp;cacheSeconds=3600" alt="ModelScope dataset downloads"></a>
-</p>
-
-</div>
-
-## Abstract
-
-PhysEditWorld is a multimodal dataset for studying how game world models respond to explicit changes in physics. The first release focuses on gravity. The Unreal Engine 5 toolkit implements **matched replay** by running the same recorded actions at several gravity levels with a fixed scene, initial state, character controller, and camera policy.
-
-The dataset spans **12 UE5 scenes**, **100+ hours of gameplay**, and **60M+ rendered frames**. It includes synchronized multi-view RGB, depth, normals, and audio, along with action traces, camera trajectories, engine states, semantic annotations, and gravity labels. The paper reports improvements in gravity-sensitive motion generation and gravity understanding after training with PhysEditWorld. [Full abstract](https://arxiv.org/abs/2606.26694).
-
-## UE 5.7 Editor plugin · 0.1.0-rc.2
-
-[Build and install the plugin](Plugins/PhysEditWorld/README.md) in a clean Third Person project. Open **Window → PhysEditWorld**, click **Record**, move and jump, then press **T** and choose **Replay Latest**. No Blueprint changes are needed.
-
-For a fixed-step comparison, [replay a matched jump](Examples/ThirdPerson/README.md) at 0.5× and 1.0× gravity. The example captures input and character trajectories at 60 Hz. You can also [replay your own recording](Plugins/PhysEditWorld/README.md#replay-a-saved-take). Movie Render Graph output and the Linux batch tools are still in preparation.
-
-## Open-source checklist
-
-- [x] Publish the **dataset** on ModelScope.
-- [x] Provide the **UE 5.7 Editor plugin** release candidate for scene preparation, action recording, and replay setup.
-- [ ] Release the **Linux batch tools** for plan validation, headless replay, rendering, and video encoding.
-- [ ] Release the **Third Person rollout demo** with the same movement and jump inputs replayed at **0.5× and 1.0× gravity**.
-
-The trajectory example and planned rendering demo use the standard UE 5.7 **Third Person** template with **Variant** set to **None**. [Epic’s template guide](https://dev.epicgames.com/documentation/en-us/unreal-engine/third-person-template-in-unreal-engine?application_version=5.7)
 
 ## Citation
 

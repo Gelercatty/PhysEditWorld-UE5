@@ -1,7 +1,7 @@
 {
     "FileVersion": 3,
-    "Version": 3,
-    "VersionName": "0.1.0-rc.2",
+    "Version": 4,
+    "VersionName": "0.1.0",
     "FriendlyName": "PhysEditWorld",
     "Description": "Scene preparation, input recording, matched replay and trajectory capture for Unreal Engine 5.7.",
     "Category": "Editor",

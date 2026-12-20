@@ -1,6 +1,6 @@
 # PhysEditWorld Editor plugin
 
-Version **0.1.0-rc.2** adds scene preparation, Enhanced Input recording, replay and trajectory capture to UE 5.7. Your project provides the level, character, input assets and any Movie Render Graphs. Start with an unmodified **Third Person** Blueprint project, **Variant = None**.
+Version **0.1.0** adds scene preparation, Enhanced Input recording, replay and trajectory capture to UE 5.7. Your project provides the level, character, input assets and any Movie Render Graphs. Start with an unmodified **Third Person** Blueprint project, **Variant = None**.
 
 ## First recording on Windows
 
@@ -77,4 +77,4 @@ A render graph, production rig, batch scheduler and video encoder are outside th
 
 ## Source
 
-The source derives from the PhysEditWorld project modules. Changes for this candidate include plugin registration, removal of project-specific asset defaults, tab-scoped pipeline monitoring, UE 5.7 filename handling and trajectory capture fixes. See [LICENSE](LICENSE) for the plugin source. Unreal Engine and template assets are supplied by the user's engine installation.
+The source derives from the PhysEditWorld project modules. Changes for this release include plugin registration, removal of project-specific asset defaults, tab-scoped pipeline monitoring, UE 5.7 filename handling and trajectory capture fixes. See [LICENSE](LICENSE) for the plugin source. Unreal Engine and template assets are supplied by the user's engine installation.
